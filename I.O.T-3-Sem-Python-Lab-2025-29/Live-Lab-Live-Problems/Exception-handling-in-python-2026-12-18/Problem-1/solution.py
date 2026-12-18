@@ -3,7 +3,7 @@
 # Category: Live Lab Problems
 # Question: Problem 1 (Safe Division (ZeroDivisionError))
 # Score: 1/1 (4/4 Test Cases Passed)
-# Synced: Friday, December 18, 2026 at 9:50 AM
+# Synced: Friday, December 18, 2026 at 9:53 AM
 
 num1=float(input("enter first number"))
 num2=float(input("enter second number"))
